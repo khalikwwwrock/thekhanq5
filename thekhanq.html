@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THE KHANQ — Fine Dining</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="logo">THE KHANQ</div>
+    <nav class="navlinks">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <button class="btn-gold" id="open-reserve">Book</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Hero">
+    <div class="bg" id="hero-bg"
+         style="background-image:url('img1-hero.jpg');">
+    </div>
+    <div class="hero-inner container">
+      <h1 class="k-title reveal">A New Era of Turkic Fine Dining</h1>
+      <p class="k-sub reveal">Seasonal tasting menus · ceremonial service · Michelin ambition — crafted in Tashkent.</p>
+      <div class="hero-cta reveal">
+        <a class="btn-gold" href="#book">Reserve</a>
+        <a class="btn-outline" href="#menu">Discover Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="reveal">Our Story</h2>
+      <p class="lead reveal">THE KHANQ reimagines Turkic culinary heritage through modern techniques —
+        a tasting journey designed to celebrate seasonality, technique and ceremony.
+        Each menu tells a story, each plate is a chapter.</p>
+
+      <div class="two" style="margin-top:36px">
+        <div class="feature-img reveal">
+          <img src="img2-about.jpg" alt="Chef plating">
+        </div>
+        <div class="reveal">
+          <h3 style="font-family:'Playfair Display',serif;color:#fff;margin-top:0">Craft & Philosophy</h3>
+          <p style="color:var(--muted)">We source ingredients from Central Asian agro-communities, combine fermentation and smoke with modern plating, and aim to create sensory narratives that stay with guests long after dessert.</p>
+          <div style="margin-top:20px">
+            <a class="btn-gold" href="#contact">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="section">
+    <div class="container">
+      <h2 class="reveal">Seasonal Tasting Sets</h2>
+      <p class="lead reveal">Three menus curated by the Head Chef — each one limited and rotating with the seasons.</p>
+
+      <div class="cards reveal">
+        <div class="card">
+          <h3>Autumn Set</h3>
+          <p>7-course tasting with fermented beetroot, smoked lamb, and walnut paste.</p>
+        </div>
+        <div class="card">
+          <h3>Winter Set</h3>
+          <p>8-course warming menu with roasted vegetables, rich broths and date reductions.</p>
+        </div>
+        <div class="card">
+          <h3>Chef's Signature</h3>
+          <p>Seasonal surprise by the Chef — limited to 12 guests per service.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="reveal">Gallery</h2>
+      <p class="lead reveal">A visual taste — food, interiors and moments.</p>
+
+      <div class="gallery reveal" style="margin-top:24px">
+        <img src="img3-gallery1.jpg" alt="gallery1">
+        <img src="img4-gallery2.jpg" alt="gallery2">
+        <img src="img5-gallery3.jpg" alt="gallery3">
+        <img src="img6-gallery4.jpg" alt="gallery4">
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION CTA -->
+  <section id="book" class="section">
+    <div class="container" style="text-align:center">
+      <h2 class="reveal">Reservations</h2>
+      <p class="lead reveal">Reservations open soon. Join our waitlist for priority booking and exclusive previews.</p>
+      <div class="reveal" style="margin-top:18px">
+        <button id="open-reserve-2" class="btn-gold">Join Waitlist</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container" style="text-align:center">
+      <h2 class="reveal">Contact</h2>
+      <p class="lead reveal">📍 Tashkent, Uzbekistan · 📞 +998 (XX) XXX-XX-XX · ✉️ info@thekhanq.com</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="foot-row">
+      <div>© 2025 THE KHANQ</div>
+      <div>
+        <a href="#" style="color:var(--muted);text-decoration:none;margin-right:12px">Instagram</a>
+        <a href="#" style="color:var(--muted);text-decoration:none">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- RESERVATION MODAL -->
+  <div class="modal-back" id="modal-back">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <h3 id="modal-title">Join Waitlist</h3>
+      <p style="color:var(--muted);margin-top:6px">Leave your contact — we'll email you when reservations open.</p>
+      <div style="margin-top:12px">
+        <div class="form-row">
+          <input id="name" placeholder="Full name" />
+        </div>
+        <div class="form-row">
+          <input id="phone" placeholder="Phone or WhatsApp" />
+        </div>
+        <div class="form-row">
+          <input id="email" placeholder="Email address" />
+        </div>
+        <div class="form-row">
+          <textarea id="note" placeholder="Message (optional)" rows="3"></textarea>
+        </div>
+        <div class="actions">
+          <button class="btn-outline" id="close-modal">Cancel</button>
+          <button class="btn-gold" id="send-waitlist">Send</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
